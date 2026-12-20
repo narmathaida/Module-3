@@ -6,7 +6,7 @@ To write a Python program that filters out and returns all elements from a list 
 ## 🧠 Algorithm
 1. Import the `re` module.
 2. Initialize an empty list `l1` to store results.
-3. Define a list of words:  
+3. Define a list of words:   
    `items = ['goal', 'new', 'user', 'sit', 'eat', 'dinner']`
 4. Iterate through each word in the list:
    - Use `re.search(r"e", i)` to check if the word contains `'e'`.
